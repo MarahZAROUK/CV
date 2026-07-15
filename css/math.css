@@ -1,0 +1,127 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap');
+
+*{
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+   background-color: rgb(135, 143, 151);
+    color: white;
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+}
+img{
+max-width: 100%;
+}
+a{
+    text-decoration: none;
+}
+.container{
+    width: 100%;
+     margin:  0 auto ; 
+}
+.page {
+    width: 100%;
+    max-width: 500px;
+  }
+a.back-link {
+    color: #ccc;
+    text-decoration: none;
+    display: inline-block;
+    margin-bottom: 20px;
+    font-size: 20px;
+    font-weight: 700;
+    background-color:#B35A38;;
+border-radius: 20px;
+padding: 10px;
+transition: all .2s ease;
+}
+a.back-link i{
+font-size: 18px;
+}
+a.back-link:hover{
+    background-color:  hsl(24, 68%, 35%);
+    transform: scaleY(1.07);
+}
+
+  h1 {
+    color: white;
+    margin-bottom: 5px;
+  }
+
+  p.subtitle {
+    color: #cccccc;
+    margin-bottom: 25px;
+  }
+
+
+  .add-row {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+  }
+
+  .add-row input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 15px;
+  }
+
+  .add-row button{
+    background-color: #e2732a;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+}
+.add-row button:hover{
+    background-color: hsl(24, 68%, 35%);
+}
+
+ 
+  .expense {
+    display: flex;
+    align-items: center;
+    background-color: #434149;
+    /* border: 1px solid #555; */
+    border-radius: 8px;
+    padding: 12px;
+    margin-bottom: 10px;
+  }
+
+  .expense span {
+    flex: 1;
+    color: white;
+  }
+
+  .delete-btn {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+  }
+  .remaining {
+    margin-top: 20px;
+    font-size: 18px;
+    color: #e2732a;
+    font-weight: bold;
+  }
+
+
+  @media (max-width: 480px) {
+    body {
+      padding: 20px 12px;
+    }
+    .add-row {
+      flex-direction: column;
+    }
+    .add-row button {
+      width: 100%;
+    }
+  }

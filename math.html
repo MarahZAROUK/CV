@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>احسب دخلك</title>
+<link rel="stylesheet" href="css/math.css">
+<link rel="stylesheet" href="css/all.min.css">
+</head>
+<body>
+    <div class="page">
+
+  <a href="index.html" class="back-link"> رجوع للسيرة الذاتية <i class="fas fa-arrow-left "></i></a>
+
+  <h1>المصروفات</h1>
+  <p class="subtitle">راقب راتبك ومصاريفك وشوف كم متبقي معك</p>
+
+
+  <div class="add-row">
+    <input type="number" id="salaryInput" placeholder="راتبي (مثلا 1000)">
+    <button onclick="setSalary()">تحديد</button>
+  </div>
+
+ 
+  <div class="add-row">
+    <input type="text" id="expenseName" placeholder="اسم المصروف">
+    <input type="number" id="expenseAmount" placeholder="المبلغ">
+    <button onclick="addExpense()">إضافة</button>
+  </div>
+
+
+  <div id="expenseList"></div>
+
+
+  <p class="remaining">المتبقي: <span id="remainingText">0</span> شيكل</p>
+  <script src="js/math.js"></script>
+
+</div>
+</body>
+</html>
